@@ -1,3 +1,7 @@
 torch
 transformers
 sentence-transformers
+streamlit
+pypdf
+groq
+numpy
